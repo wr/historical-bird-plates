@@ -11,7 +11,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BOOKS = {"havell": "Audubon, *America*", "gould-europe": "Gould, *Europe*", "gould-australia": "Gould, *Australia*",
-         "gould-asia": "Gould, *Asia*", "gould-britain": "Gould, *Great Britain*"}
+         "gould-asia": "Gould, *Asia*", "gould-britain": "Gould, *Great Britain*",
+         "dresser-europe": "Dresser, *Europe*"}
 STATUS = {"none": "not identified", "low": "low", "medium": "leaning"}
 
 

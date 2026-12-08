@@ -18,7 +18,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BOOKS = OrderedDict([("havell", "Audubon, *The Birds of America*"), ("gould-europe", "Gould, *The Birds of Europe*"),
                      ("gould-australia", "Gould, *The Birds of Australia*"), ("gould-asia", "Gould, *The Birds of Asia*"),
-                     ("gould-britain", "Gould, *The Birds of Great Britain*")])
+                     ("gould-britain", "Gould, *The Birds of Great Britain*"),
+                     ("dresser-europe", "Dresser, *A History of the Birds of Europe*")])
 
 
 def norm(s: str) -> str:
