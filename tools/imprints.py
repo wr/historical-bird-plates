@@ -90,7 +90,8 @@ ROOT = credits.ROOT
 CACHE = ROOT / ".cache"
 ASSETS = Path.home() / "Projects" / "historical-bird-plates-assets"
 RELEASE = {"havell": "havell-v2", "gould-europe": "gould-europe-v2", "gould-australia": "gould-australia-v1",
-           "gould-britain": "gould-britain-v2", "gould-asia": "gould-asia-v1"}
+           "gould-britain": "gould-britain-v2", "gould-asia": "gould-asia-v1",
+           "dresser-europe": "dresser-europe-v1"}
 UA = {"User-Agent": "historical-bird-plates imprints (+https://github.com/wr/historical-bird-plates)"}
 BAND = 0.35             # scan: the bottom of the scan shown for a hard case
 REGION = 0.5            # crop: the lower part of the sheet searched for credit lines

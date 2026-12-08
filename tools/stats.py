@@ -10,7 +10,7 @@ import csv
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-ORDER = ["havell", "gould-europe", "gould-australia", "gould-asia", "gould-britain"]
+ORDER = ["havell", "gould-europe", "gould-australia", "gould-asia", "gould-britain", "dresser-europe"]
 
 
 def read(path: Path) -> list[dict]:

@@ -57,6 +57,12 @@ FOLIOS = [
      "by_volume": True,
      "intro": "Five volumes and 367 plates, drawn by John Gould with H. C. Richter, W. Hart and J. Wolf, "
               "lithographed, hand-coloured and published in parts in London."},
+    {"id": "dresser-europe", "author": "Henry Eeles Dresser", "title": "A History of the Birds of Europe",
+     "years": "1871–96", "start": 1871, "end": 1896, "cite": "Dresser, A History of the Birds of Europe",
+     "short": "Dresser", "medium": "Hand-coloured lithograph", "release": "dresser-europe-v1", "by_volume": False,
+     "intro": "Nine volumes and 722 plates, drawn and lithographed by John Gerrard Keulemans and Joseph Wolf, "
+              "hand-coloured and published in parts in London.",
+     "credit": "Smithsonian Libraries and Archives, via the Biodiversity Heritage Library."},
 ]
 # Scans credited to someone other than the folio's source, by (folio, plate key). The havell-v2
 # release notes credit plate 165, cut from the University of Pittsburgh's copy, separately.

@@ -39,7 +39,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-FOLIOS = ["havell", "gould-europe", "gould-australia", "gould-asia", "gould-britain"]
+FOLIOS = ["havell", "gould-europe", "gould-australia", "gould-asia", "gould-britain", "dresser-europe"]
 ROLES = ("drew", "lithographed", "engraved", "retouched", "printed", "coloured")
 
 # A wording written before the names -> the roles it gives them.
@@ -125,6 +125,16 @@ NAMES = {
     "R. Havell Sen.": ("Robert Havell Sr.",),
     "R. Havell & Son": ("Robert Havell & Son",),
     "R. Havell and Son": ("Robert Havell & Son",),
+    "J.G. Keulemans": ("John Gerrard Keulemans",),
+    "J.G.Keulemans": ("John Gerrard Keulemans",),
+    "M. & N. Hanhart": ("M. & N. Hanhart",),
+    "M. and N. Hanhart": ("M. & N. Hanhart",),
+    "Hanhart": ("M. & N. Hanhart",),
+    "Mintern Bros.": ("Mintern Bros.",),
+    "Mintern Bros": ("Mintern Bros.",),
+    "J. Smit": ("Joseph Smit",),
+    "E. Neale": ("Edward Neale",),
+    "J. Nugent Fitch": ("John Nugent Fitch",),
 }
 # A name form that stands for someone in one folio only -> who it is there. Looked up
 # after NAMES, and only when a folio is given.

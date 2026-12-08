@@ -1,0 +1,438 @@
+volume,leaf,pencil,caption_english,caption_latin,orientation,note
+II,112,10,White's Thrush,Turdus varius,portrait,
+II,120,11,Black-throated Thrush,Turdus atrogularis,portrait,
+II,126,12,Siberian Thrush,Turdus sibiricus,portrait,
+II,156,14,Ring-Ouzel,Turdus torquatus,portrait,
+II,258,22,Isabelline Chat,Saxicola isabellina,portrait,
+II,272,25,Black-eared Chat,Saxicola melanoleuca,portrait,
+II,290,28,Arabian Chat,Saxicola erythraea,portrait,
+II,322,34,Hooded Chat,Saxicola monacha,portrait,
+II,346,38,Whinchat,,landscape,landscape (rotate 90)
+II,356,39,Stonechat,Saxicola rubicola,landscape,landscape (rotate 90)
+II,390,43,Indian Redstart,Ruticilla rufiventris,portrait,
+II,406,45,Moussier's Redstart,Ruticilla moussieri,portrait,
+II,412,46,Güldenstädt's Redstart,Ruticilla erythrogastra,portrait,
+II,432,50,Bluethroat,Cyanecula wolfii,landscape,landscape (rotate 90)
+II,446,51,Redbreast,Erithacus rubecula,portrait,
+II,514,58,Lesser Whitethroat,Sylvia curruca,portrait,
+II,528,60,Spectacled Warbler,Sylvia conspicillata,portrait,
+II,540,62,Sardinian Warbler,Sylvia melanocephala,portrait,
+II,554,64,Orphean Warbler,Sylvia orphea,portrait,
+II,562,65,Rüppell's Warbler,Sylvia rueppelli,portrait,
+II,568,66,Blackcap,Sylvia atricapilla,portrait,
+II,578,67,Garden Warbler,Sylvia salicaria,portrait,
+II,586,68,Barred Warbler,Sylvia nisoria,portrait,
+II,632,74,Yellow-browed Warbler,Phylloscopus superciliosus,portrait,
+II,770,88,Great Reed Warbler,Acrocephalus arundinaceus,portrait,
+III,32,97,Streaked Wrenwarbler,Drymaca gracilis,portrait,
+III,42,86,2 Palestine,Argya fulva,portrait,
+III,124,107,1 Algerian Coal-titmouse,Parus ledouci,portrait,
+III,142,109,1 2 Marsh Titmouse,Parus palustris,portrait,
+III,164,110,Siberian Marsh-titmouse,Parus camtschatkensis,portrait,
+III,168,111,Sombre Titmouse,Parus lugubris,portrait,
+III,182,113,1 2 Blue Titmouse,Parus caruleus,portrait,
+III,224,117,Chesnut Crowned Titmouse,Egithalus castaneus,portrait,
+III,292,124,Common Wren,Troglodytes parvulus,portrait,
+III,358,130,Blackheaded Wagtail,Motacilla melanocephala,portrait,
+III,382,133,Berthelot'S Pipit,Anthus bertheloti,portrait,
+III,388,134,Petchora Pipit,Anthus seebohmi,portrait,
+III,440,140,Water Pipit,Anthus spinoletta,landscape,landscape (rotate 90)
+III,462,142,Dusky,Pycnonotus flavala,portrait,
+III,468,143,I Palestine Bulbul,Pycnonotus xanthopycius,portrait,
+III,534,151,Lanius Auriculatus,Lanius reis,portrait,
+III,584,156,Spotted Flycatcher,Muscicapa grisola,portrait,
+III,594,158,1 White Collared Flycatcher,Muscicapa collaris,portrait,
+III,618,160,Ibarnswallow,Hirundo rustica,portrait,
+III,676,165,Pale Crag-martin,Cotyle obsoleta,portrait,
+III,722,171,Tristrams Serin,Serinus canonicus,portrait,
+III,740,174,Greenfinch,Lgurinus chloris,portrait,
+III,772,177,Spanishsparrow,Passer hispaniolensis,portrait,
+III,804,181,Alpine Snowfinch,Montifringilla nivalis,portrait,
+IV,28,183,Azorean Chaffinch,Fringilla tintillon,portrait,
+IV,88,190,Greenland Redpoll,Linota hornemanni,portrait,
+IV,94,191,Twite,Linaria flavirostris,portrait,
+IV,108,193,Caucasian Rose-finch,Carpodacus rubicillus,portrait,
+IV,118,195,Scarlet Grosbeak,Carpodacus erythrinus,portrait,
+IV,152,199,Common,Pyrrhula europea,portrait,
+IV,178,202,Parrot,Loxia pytiopsittaca,portrait,
+IV,198,204,I Two-barred Crossbill,Loxia leucoptera,portrait,
+IV,204,205,Two-barred Crossbill,Loxia bifasciata,portrait,
+IV,232,208,Bunting,Emberiza miliaria,landscape,landscape (rotate 90)
+IV,250,210,Cirlus,,landscape,landscape (rotate 90)
+IV,260,211,Ortolan,Emberiza hortulana,portrait,
+IV,296,215,Caesia,Emberiza ortulana,landscape,landscape (rotate 90)
+IV,304,217,Emberiza Leucocephala,Emberiza leucocephala,portrait,
+IV,312,218,Emberiza Aureola,Emberiza aureola,portrait,
+IV,320,219,Rustic Buntinc,Emberiza rustica,portrait,
+IV,328,220,Little Bunting,Emberiza pusilla,portrait,
+IV,336,221,I Inwinter,Emberiza scheniclus,portrait,
+IV,338,222,I Reed Bunting,Emberiza schceniclus,portrait,
+IV,380,226,Curve Billed Lark,Certhilauda desertorum,portrait,
+IV,448,233,Desert Lark,Ammomakes oeserti,portrait,
+IV,456,234,Gould'S Desert Lark,Ammomanes cinctura,portrait,
+IV,464,235,Short-toed Lark,Calandrella brachydactyla,portrait,
+IV,474,236,Andalucian Short-toed Lark,Calandrella minor,landscape,landscape (rotate 90)
+IV,496,239,Calandra,,landscape,landscape (rotate 90)
+IV,512,241,Tartarica,,landscape,landscape (rotate 90)
+IV,526,243,Shore Lark,Otocorys alpestris,portrait,
+IV,550,246,Young And Adin Winter,Sturnus vulgaris,portrait,
+IV,552,247,Common Starling,Sturnus vulgaris,portrait,
+IV,576,250,Rose-coloured Starling,Pastor roseus,portrait,
+IV,630,253,Siberian Jay,Perisoreus infaustus,portrait,
+IV,642,254,Common Jay,Garrulus glandarius,portrait,
+IV,650,255,Brandt'S Jay,Garrulus brandti,portrait,
+IV,668,258,Algerian Black-headed Jay,Garrulus cervicaus,portrait,
+IV,674,259,Azure-winged Magpie,Cyanopica cooki,portrait,
+IV,826,272,Egyptian Goatsucker,Caprimulgus egyptius,portrait,
+IX,36,634,1 Hermit Thrush,Turdus swainsonii,portrait,
+IX,46,635,Alpine Ring-ousel,Turdus alpestris,portrait,
+IX,62,636,Seebohms Wheatear,Saxicola seebohmi,portrait,
+IX,66,637,Ehrenbergs Chat,Saxicola vittata,portrait,
+IX,70,638,1 Red-tailed Chat,Saxicola chrysopygia,portrait,
+IX,74,639,Pied Chat,Saxicola picata,portrait,
+IX,80,641,Pied Bush-chat,Pratincola caprata,portrait,
+IX,86,640,Liniern,Pratincola dacotia,portrait,
+IX,90,642,Goulds Redstart,Rulicilla ochrura,portrait,
+IX,96,643,Eversmanns Redstart,Ruticilla erythronota,portrait,
+IX,102,644,Persian Robin,Erithacus hyrcanus,portrait,
+IX,106,645,Persian Nightingale,Daulias hafizi,portrait,
+IX,112,646,1 Least Whitethroat,Sylvia minuscula,portrait,
+IX,120,647,Menetries Warbler,Sylvia mystacea,portrait,
+IX,126,648,Desert Warbler,Sylvia nana,portrait,
+IX,134,649,Tristrams Warbler,Melizophilus deserticolus,portrait,
+IX,146,650,1 Plain Willow Warbler,Phylloscopus neglectus,portrait,
+IX,152,651,Greenish Willow Warbler,Phylloscopus viridanus,portrait,
+IX,166,652,Eastern Grasshopper Warbler,Locustella straminea,portrait,
+IX,176,653,1 Algerian Scrub Warbler,Scotocerca inquieta,portrait,
+IX,180,654,1 Brown Accentor,Accentor fulvescens,portrait,
+IX,188,655,Acredulamacedonica,Acredula macedonica,portrait,
+IX,194,656,1 Indian Grey Titmouse,Parus atriceps,portrait,
+IX,202,657,Persian Coal Titmouse,Parus pheonotus,portrait,
+IX,206,658,Cyprian Coal Titmouse,Parus cypriotes,portrait,
+IX,210,659,Pleskes Blue Titmouse,Parus pleskei,portrait,
+IX,216,660,White Bellied Titmouse,Parus palmensis,portrait,
+IX,220,661,Hierran Titmouse,Parus ombriosus,portrait,
+IX,224,662,Corsican Nuthatch,Sitta whiteheadi,portrait,
+IX,236,663,Masked Wagtail,Motacilla personata,portrait,
+IX,242,664,Yellow Browed Wagtail,Motacilla xanthophrys,portrait,
+IX,248,665,Brown Rock-pipe,Anthus similis,landscape,landscape (rotate 90)
+IX,252,666,Bogdanoffs' Shrike,Lanius grimmi,portrait,
+IX,258,667,Eversmanns Shrike,Lanius funereus,portrait,
+IX,264,668,1 Eversmann'S Shrike,Lanius funereus,portrait,
+IX,276,669,Radde'S Shrike,Lanius raddii,portrait,
+IX,284,670,Himalayan Goldfinch,Carduelis caniceps,portrait,
+IX,288,671,Whitewinged Grosbeak,Coccothraustes carneipes,portrait,
+IX,294,672,Saxaut Sparrow,Passer ammodendri,portrait,
+IX,300,673,Snow Finch,Montifringilla nivalis,portrait,
+IX,304,674,Palman Chaffinch,Fringilla palme,portrait,
+IX,310,675,Minterm Pros Imo,Erythrospiza obsoleta,portrait,
+IX,316,676,Mongolian Desert Finch,Bucanetes mongolicus,portrait,
+IX,322,677,Cassins Bullfinch,Pyrrhula cassini,portrait,
+IX,328,678,Siberian Rose-finch,Uragus sibiricus,portrait,
+IX,334,679,Redbanded Crossbill,Loxia rubrifasciata,portrait,
+IX,338,680,Red-headed Bunting,Emberiza luteola,portrait,
+IX,344,681,Greynecked Bunting,Emberisa huttoni,portrait,
+IX,350,682,House Bunting,Emberiza sahare,portrait,
+IX,356,683,Siberian Meadow Bunting,Emberiza cioides,portrait,
+IX,364,684,Ark,Alauda gulgula,landscape,landscape (rotate 90)
+IX,376,685,Panders Ground Chough,Podoces panderi,portrait,
+IX,384,686,Persian Jay,Garrulus hyrcanus,portrait,
+IX,390,687,Whitewinged Woodpecker,Picus leucopterus,portrait,
+IX,398,688,Caucasian Spotted Woodpecker,Picus poelzami,portrait,
+IX,404,689,Danfordi,Picus minor,portrait,
+IX,408,690,6 90,Gecinus flavirostris,portrait,
+IX,414,691,Scoops Bros,Scops owl,portrait,
+IX,418,692,Egyptian Eagle-owl,Bubo ascalaphus,portrait,
+IX,426,693,Shikra,Accipiter badius,portrait,
+IX,440,694,Syaicirveid,Sacred ibis,portrait,
+IX,446,695,American Wigeon,Mareca americana,landscape,landscape (rotate 90)
+IX,454,696,Hooded Merganser,Mergus cucullatus,portrait,
+IX,460,697,Eastern Ring-dove,Columba casiotis,portrait,
+IX,464,698,Indian Stock-dove,Columba eversmanni,portrait,
+IX,474,699,Senegalsandgrouse,Pterocles senegallus,portrait,
+IX,480,700,Sandgrouse,Pterocles coronatus,landscape,landscape (rotate 90)
+IX,486,701,Persian Pheasant,Phasianus persicus,landscape,landscape (rotate 90)
+IX,492,702,Pheasant,Phasianus principalis,landscape,landscape (rotate 90)
+IX,498,703,Senegal Francolin,Francolinus bicalcaratus,portrait,
+IX,504,704,Menzbiers Hazelgrouse,Bonasa griseiventris,portrait,
+IX,508,705,19C,Tetrao uralensis,portrait,
+IX,512,706,Indian Gaelinule,Porphyrio poliocephalus,portrait,
+IX,518,707,Etlith,Grus antigone,portrait,
+IX,524,709,Kittlitz'S Plover,Agialitis pecuaria,portrait,
+IX,530,708,Killdeer Plover,Agialitis vocifera,portrait,
+IX,540,710,Redwattledlapwing,Lobivanellus indicus,portrait,
+IX,548,711,Mic,Hematopus moquini,portrait,
+IX,554,712,Sharp-tailed Sandpiper,Anita acuminata,landscape,landscape (rotate 90)
+IX,560,713,Spotted Sandpiper,Totanus maeularius,portrait,
+IX,568,714,Solitary Sandpiper,Totanus solitarius,portrait,
+IX,574,715,Yellow Shanks,Totanus flavipes,portrait,
+IX,582,716,Tern,Sterna maximus,landscape,landscape (rotate 90)
+IX,588,717,Bonaparte'S Gull,Larus philadelphia,portrait,
+IX,598,718,Yspetrei,Oceanodroma,landscape,landscape (rotate 90)
+IX,604,719,Petrel,Pelagodroma,landscape,landscape (rotate 90)
+IX,610,720,Dusky Shearwater,Puffinus obscurus,portrait,
+IX,620,721,Soft-plumaged Petrel,Astrelata mollis,portrait,
+IX,624,722,White-billed Diver,Colymbus adamsii,landscape,landscape (rotate 90)
+V,58,277,Syrian Pied Woodpecker,Picus syriacus,portrait,
+V,86,282,Lesser Spotted Woodpecker,Picus minor,portrait,
+V,136,287,Algerian Green Woodpecker,Gecinus vaillantii,portrait,
+V,140,288,Grey-headed Green Woodpecker,Gecinus canus,portrait,
+V,162,290,Common Kingfisher,Alcedo ispida,portrait,
+V,176,291,Pied Kingfisher,Ceryle rudis,portrait,
+V,196,293,Coracias Garrula,Coracias garrula,portrait,
+V,206,294,Indian Roller,Coracias indica,portrait,
+V,214,295,Common Bee-eater,Merops apiaster,portrait,
+V,226,296,Blue-cheeked Bee-eater,Merops persicus,portrait,
+V,234,297,Little Green Bee-eater,Merops viridis,portrait,
+V,288,300,Great Spotted Cuckoo,Coccystes glandarius,portrait,
+V,310,302,Barn Owl,Strix flammea,portrait,
+V,344,305,Cape Eared-owl,Asio capensis,portrait,
+V,360,307,Uralowl,Syrnium uralense,portrait,
+V,366,308,Lapp-owl,Syrnium lapponicum,portrait,
+V,402,312,American Hawk-owl,Surnia funerea,portrait,
+V,414,313,Nyctalatengmalmi,Nyctala tengmalm,portrait,
+V,426,314,Scopsgiu,Scops owl,portrait,
+V,460,317,Ff Rte,Athene noctua,portrait,
+V,472,318,Southern Little Owl,Athene glaux,portrait,
+V,480,319,Griffon Vulture,Gyps fulvus,portrait,
+V,482,320,Criffon Vulture,YOUNG,portrait,
+V,494,321,Cinereous Vulture,Vultur monachus,landscape,landscape (rotate 90)
+V,504,322,Egyptianvulture,Neophron percnopterus,portrait,
+V,518,324,Bearded Vulture,Gypaetus barbatus,portrait,
+V,536,326,Marsh Harrier,Circus aeruginosus,portrait,
+V,538,327,Marsh Harrier,Circus aruginosus,portrait,
+V,548,328,Montacu'S Harrier,Circus cineraceus,portrait,
+V,598,333,Lonc-lecged Buzzard,Buteo ferox,portrait,
+V,610,335,Rough-legged Buzzard,Buteo rufinus,portrait,
+V,670,342,19K,Aquila adalberti,portrait,
+V,678,344,Imperial Eagle,Aquila mogilnik,portrait,
+V,692,345,Golden Eagle,Aquila chrysaetus,portrait,
+V,706,346,Pallas' Seaeagle,Haliaetus leucoryphus,portrait,
+V,714,347,Sea Eagle,SEA EAGLE,portrait,
+V,716,348,Sea Eagle,Halaeetus albicilla,portrait,
+V,730,349,Shorttoed Eagle,Clanga hastata,portrait,
+V,780,356,Sparrow-hawk,Sil,landscape,landscape (rotate 90)
+V,784,358,Hawk,Accipiter nisus,landscape,landscape (rotate 90)
+V,820,359,Levant Sparrow-hawk,Accipiter srevipes,portrait,
+V,822,360,Levant Sparrow,Accipiter brevipes,portrait,
+V,834,361,Common Kite,Milvus ictinus,portrait,
+VI,22,365,Honey Buzzard,Pernis apivorus,portrait,
+VI,24,366,Honey Buzzard,Pernis apivorus,portrait,
+VI,38,367,Jerfalcon,Falco gyrfalco,portrait,
+VI,46,368,M I Hnhart M,,landscape,landscape (rotate 90)
+VI,48,369,Greenland Falcon,Falco candicans,portrait,
+VI,64,372,Peregrine,Falco peregrinus,portrait,
+VI,78,373,Lesser Peregrine,Falco minor,portrait,
+VI,84,374,Barbary Falcon,Falco barbarus,portrait,
+VI,100,376,Saker,Falco sacer,portrait,
+VI,102,377,Saker,SAKER,portrait,
+VI,132,380,Merlin,Falco regulus,portrait,
+VI,134,381,Merlin,Falco columbarius,portrait,
+VI,158,383,Eleonoran Falcon,Falco eleonora,landscape,landscape (rotate 90)
+VI,202,387,Osprey,Pandion haliaetus,portrait,
+VI,230,389,Shag,Phalacrocorax graculus,portrait,
+VI,238,390,African Cormorant,Phalacracorax africanus,portrait,
+VI,244,391,Picmy Cormorant,Phalacrocgorax pygmaus,portrait,
+VI,268,393,Hanbartimp,Pelecanus onocrotalus,portrait,
+VI,286,395,Common Heron,Ardea cinerea,portrait,
+VI,316,398,Great White Egret,Ardea alba,portrait,
+VI,334,400,I Buffbacked Heron,Ardea bubulcus,portrait,
+VI,376,403,Bittern,Botaurus stellaris,portrait,
+VI,386,404,American Bittern,Botaurus lentiginosus,portrait,
+VI,396,405,White Stork,Ciconia alba,portrait,
+VI,422,407,Spoonbill,Platea leucorodia,portrait,
+VI,434,408,Redcheeked Ibis,Redcheeked ibis,portrait,
+VI,442,409,Glossyibis,Plegadis falcinellus,landscape,landscape (rotate 90)
+VI,484,413,Pinkfooted Goose,Anser brachyrhynchus,portrait,
+VI,508,415,Brent Goose,Bernicla leucopsis,landscape,landscape (rotate 90)
+VI,524,416,Red-breasted Goose,Bernicla ruficollis,portrait,
+VI,544,418,Swan,Cycnus olor,landscape,landscape (rotate 90)
+VI,546,419,Swan,5  NVMS SMOIMAE 2,landscape,landscape (rotate 90)
+VI,602,422,Mallard,UAE,landscape,landscape (rotate 90)
+VI,614,423,Duck,Anas angustirostris,landscape,landscape (rotate 90)
+VI,636,425,Shoveller,Spatula clypeata,landscape,landscape (rotate 90)
+VI,648,426,Crecca,Pens rea,landscape,landscape (rotate 90)
+VI,656,427,Teal,Querquedula,landscape,landscape (rotate 90)
+VI,666,428,Formosa,,landscape,landscape (rotate 90)
+VI,682,431,Pintail,Dafila acuta,landscape,landscape (rotate 90)
+VI,696,433,Autumn Plumage,Atha,landscape,landscape (rotate 90)
+VI,708,434,Ferina,Fuligula stephens,landscape,landscape (rotate 90)
+VI,718,435,Redcrested Pochard,Fuligula rufina,landscape,landscape (rotate 90)
+VI,726,436,Scaup,Fulicula marila,portrait,
+VI,736,437,Tufted Duck,Fuligula cristata,landscape,landscape (rotate 90)
+VI,746,438,White-eyed Duck,Nyroca ferruginea,landscape,landscape (rotate 90)
+VI,774,441,Barrow'S Golden-eye,Clangula,landscape,landscape (rotate 90)
+VI,782,442,Harlequin,Histrionicus torquatus,portrait,
+VI,792,443,Longtailed Duck,Clangula hyemalis,portrait,
+VI,794,444,Longtailed Duck,Harelda glacialis,portrait,
+VI,808,445,Mollissima,sia,landscape,landscape (rotate 90)
+VI,824,446,King Eider,Somateria spectabilis,portrait,
+VI,842,448,Velvet Scoter,Oedemia fusca,portrait,
+VI,850,449,Common Scoter,Oedemia nigra,landscape,landscape (rotate 90)
+VI,858,450,Surf-scoter,Oedemia perspicillata,landscape,landscape (rotate 90)
+VI,868,451,Leucocephata,Erismatura whiteheadedduck,landscape,landscape (rotate 90)
+VI,878,452,Goosander,Mergus merganser,portrait,
+VI,888,453,Red-breasted Mercanser,Mergus serrator,portrait,
+VI,896,454,Fenale And Young,Mergellus albellus,landscape,landscape (rotate 90)
+VI,898,455,Mergusalbellus,Mergus,landscape,landscape (rotate 90)
+VII,52,459,Bolles Pigeon,Columba bollii,portrait,
+VII,56,460,Canarian Pigeon,Columba laurivora,portrait,
+VII,60,461,Madeiran Pigeon,Columba trocaz,portrait,
+VII,68,462,Turtle Dove,Turtur vulgaris,portrait,
+VII,76,463,Asiatic Turtledove,Turtur orientalis,portrait,
+VII,90,465,Egyptian Turtle Dove,Turtur senegalensis,portrait,
+VII,98,466,Black-bellied Sandgrouse,Pterocles arenarius,landscape,landscape (rotate 90)
+VII,106,467,Pintailed Sandgrouse,Pterocles alchata,landscape,landscape (rotate 90)
+VII,138,470,Greek Partridge,Caccabis saxatilis,portrait,
+VII,150,471,1 Red-legged Partridge,Caccabis rubra,portrait,
+VII,166,472,Seesee Partridge,Ammoperdix bonhami,landscape,landscape (rotate 90)
+VII,174,473,Francolin,Francolinus vulbaris,portrait,
+VII,184,474,Partridge,Perdix cinerea,portrait,
+VII,186,475,Partridge,Arborophila crudigularis,portrait,
+VII,216,477,Autim Phumage,Lagopus mutus,portrait,
+VII,228,479,Red Grouse,Lagopus scoticus,landscape,landscape (rotate 90)
+VII,242,481,Rock Ptarmican,Lagopus rupestris,portrait,
+VII,248,482,Ptarmigan,Lagopus hemileucurus,landscape,landscape (rotate 90)
+VII,254,483,Willow Ptarmigan,Lagopus albus,landscape,landscape (rotate 90)
+VII,264,485,Itjune,Lagopus albus,portrait,
+VII,270,486,Grouse,Bonasa betulina,landscape,landscape (rotate 90)
+VII,284,487,Black-grouse,i c,landscape,landscape (rotate 90)
+VII,300,488,Ceorgian Blackgrouse,Tetrao mlokosiewiczi,portrait,
+VII,308,490,Capercaillie,Tetrao urogallus,landscape,landscape (rotate 90)
+VII,324,491,Caucasian Snow Partridge,CAUCASIAN SNOW PARTRIDGE,portrait,
+VII,332,493,Caspian Snow Partridge,Tetraogallus caspius,portrait,
+VII,342,494,Andalusian Hemipode,Turnix sylvatica,portrait,
+VII,352,495,Water-rail,Rallus aquaticus,landscape,landscape (rotate 90)
+VII,364,496,Spotted Crake,Porzana maruetta,landscape,landscape (rotate 90)
+VII,374,497,Crake,Porzana bailloni,landscape,landscape (rotate 90)
+VII,394,499,Pratensis,Q x,landscape,landscape (rotate 90)
+VII,404,500,Purple Gallinule,Rubus ser.,portrait,
+VII,410,501,Green-backed Gallinule,Porphyrio smaragnotus,portrait,
+VII,416,502,Allens Gallinule,Porphyrio alleni,portrait,
+VII,424,503,Moorhen,Gallinula chloropus,portrait,
+VII,436,504,I Crested Coot,Fulica cristata,portrait,
+VII,452,505,Common Crane,Grus communis,portrait,
+VII,470,506,Demoiselle Crane,Jiemans titii,portrait,
+VII,490,508,Great Bustard,Otis tarda,portrait,
+VII,506,509,Bustard,w 5,landscape,landscape (rotate 90)
+VII,516,510,Houbarabustard,Houbara bustard,portrait,
+VII,522,511,Macqueens Bustard,Otis macqueeni,portrait,
+VII,530,512,Stone-curlew,5 'f- ',portrait,
+VII,542,513,Nordmann'S Pratincole,Glareola pratincola,landscape,landscape (rotate 90)
+VII,558,514,Cream-coloured Courser,Cursorius gallicus,portrait,
+VII,570,515,Plover,Squatarola helvetica,landscape,landscape (rotate 90)
+VII,582,517,3 Eastern Golden Plover,Squatarola helvetica,landscape,landscape (rotate 90)
+VII,596,518,Plover,Lu or,landscape,landscape (rotate 90)
+VII,608,519,' V ',Squatarola helvetica,portrait,
+VII,620,520,I Egialitis Asiatica,Asiatica,portrait,
+VII,628,522,Caspian Plover,Ecialitis asiatica,portrait,
+VII,634,523,Kentish Plover,Egialitis cantiana,portrait,
+VII,644,524,Little Ringed Plover,Aegialitis curonica,portrait,
+VII,652,525,Ring-plover,Agialitis hiaticula,portrait,
+VII,664,526,Dotterel,Eudromias morinellus,portrait,
+VII,680,527,Black-headedplover,Pluvianus egyptius,portrait,
+VII,688,528,Sociable Plover,Chettusia gregaria,portrait,
+VII,694,529,Xil,Chettusia leucura,portrait,
+VII,704,530,Spurwinged Plover,Hoplopterus spinosus,portrait,
+VII,712,531,Lapwing,Vanellus cristatus,portrait,
+VII,750,534,Avocet,Recurvirostra avocetta,portrait,
+VII,762,535,Blackwinced Stilt,Himantopus himantopus,portrait,
+VII,764,536,Black-winged Stilt,Himantopus candidus,portrait,
+VII,776,537,Red-necked Phalarope,Phalaropus hyperboreus,portrait,
+VII,786,538,Grey Phalarope,Phalaropus fulicarius,portrait,
+VII,788,539,Greyphalarope And Red Necked Phalarope,GREY PHALAROPE AND RED NECKED PHALAROPE,portrait,
+VII,800,540,Woodcock,Scolopax rusticola,landscape,landscape (rotate 90)
+VII,818,541,Double Snipe,Gallinago major,landscape,landscape (rotate 90)
+VII,830,542,Common Snipe,Gallinago gallinaria,landscape,landscape (rotate 90)
+VII,832,543,Common Snipe,_ a,landscape,landscape (rotate 90)
+VII,846,544,Jack Snipe,Callinago callinula,portrait,
+VIII,20,545,Broadbilled Sandpiper,Limicola platyrhyncha,portrait,
+VIII,30,546,Pectoral Sandpiper,Tringa maculata,portrait,
+VIII,36,547,Bonapartes Sandpiper,Tringa fuscicollis,landscape,landscape (rotate 90)
+VIII,44,548,Dunlin,Tringa alpina,portrait,
+VIII,54,549,Stint,Tringa minuta,landscape,landscape (rotate 90)
+VIII,66,550,Nans Bth,Tringa minuta,portrait,
+VIII,74,551,Stint,Tringa temmincki,landscape,landscape (rotate 90)
+VIII,82,552,3 American Stint,Tringa minutilla,landscape,landscape (rotate 90)
+VIII,92,553,Pigmy Curlew,Tringa subarquata,portrait,
+VIII,104,554,Purple Sandpiper,Tringa striata,portrait,
+VIII,114,555,Knot,Tringa canutus,portrait,
+VIII,116,556,Knot,Tringa pacifica,landscape,landscape (rotate 90)
+VIII,128,557,Pugna,Machetes ruff,landscape,landscape (rotate 90)
+VIII,130,558,Reeve,Machetes pugnax,landscape,landscape (rotate 90)
+VIII,146,559,Sanderlinc,Keulcmajis libti,portrait,
+VIII,148,560,Sanderling,Arenaria calidris,portrait,
+VIII,160,561,Buffbreasted Sandpiper,Tryngites rufescens,portrait,
+VIII,170,562,Bartram'S Sandpiper,Actiturus longicaudus,portrait,
+VIII,180,563,Commonsandpiper,Totanus hypoleucos,portrait,
+VIII,190,564,Green Sandpiper,Totanus ochropus,portrait,
+VIII,200,565,Wood Sandpiper,Totanus glareola,portrait,
+VIII,210,566,Stagnatilis,Totanus,landscape,landscape (rotate 90)
+VIII,218,567,1 Common Redshank,Tringa totanus,portrait,
+VIII,220,568,2 3 Spotted Redshank,Totanus calidris,portrait,
+VIII,222,569,1 Spotted Redshank 2 Common Redshank,,portrait,
+VIII,240,570,Greenshank,Totanus canescens,landscape,landscape (rotate 90)
+VIII,256,571,Redbreasted Snipe,Macrorhamphus redbreastedsnipe,landscape,landscape (rotate 90)
+VIII,266,572,Cinerea,XXX,landscape,landscape (rotate 90)
+VIII,276,573,Godwit,Limosa ecocephala,landscape,landscape (rotate 90)
+VIII,278,574,Godwit,Limosa lapponica,landscape,landscape (rotate 90)
+VIII,298,575,Esquimaux Curlew,Numenius borealis,portrait,
+VIII,306,576,Whimbrel,Numenius phceopus,landscape,landscape (rotate 90)
+VIII,318,577,Tenuirostris,SIYLSOYINNSL SMINAWAN,landscape,landscape (rotate 90)
+VIII,326,578,Common Curlew,Numenius arquata,portrait,
+VIII,340,579,Tern,Sterna arctictern,landscape,landscape (rotate 90)
+VIII,350,580,Common Tern,Sterna fluviatilis,landscape,landscape (rotate 90)
+VIII,362,581,Roseate Tern,Sterna dougalli,landscape,landscape (rotate 90)
+VIII,370,582,Little Tern,Sterna minuta,portrait,
+VIII,378,583,Tern,Sterna media,landscape,landscape (rotate 90)
+VIII,384,584,Caspian Tern,Sterna caspia,landscape,landscape (rotate 90)
+VIII,392,585,Cullbilled Tern,Sterna anglica,landscape,landscape (rotate 90)
+VIII,400,586,Sandwich Tern,Sterna cantiaca,landscape,landscape (rotate 90)
+VIII,408,587,Fulicinosa,Sterna fuliginosa,landscape,landscape (rotate 90)
+VIII,418,588,Hybrida,Hydrochelidon hybrida,landscape,landscape (rotate 90)
+VIII,420,589,Winter Plumage Young,Hydrochelidon,landscape,landscape (rotate 90)
+VIII,428,590,White-winged Black Tern,Knipolegus aterrimus,portrait,
+VIII,430,591,White Winced Black Tern,Hydrochelidon leucoptera,portrait,
+VIII,438,592,Blacktern,Hydrochelidon nicra,landscape,landscape (rotate 90)
+VIII,450,593,Sabine'Sgull,Xema sabinii,landscape,landscape (rotate 90)
+VIII,458,594,Cuneate-tailed Gull,Rhodostethia rosea,landscape,landscape (rotate 90)
+VIII,466,595,Eburnea,Pagophila gull,landscape,landscape (rotate 90)
+VIII,476,596,Black-headed Gull,4 cae,landscape,landscape (rotate 90)
+VIII,478,597,I Black-headedgull,Larus melanocephalus,landscape,landscape (rotate 90)
+VIII,492,598,Great Black Headed Gull,Larus ichthyaetus,landscape,landscape (rotate 90)
+VIII,498,599,Larus,Snuvi,landscape,landscape (rotate 90)
+VIII,500,599,599A,Larus minutus,landscape,landscape (rotate 90)
+VIII,510,600,Common Gull,Larus canus,landscape,landscape (rotate 90)
+VIII,520,601,2 Slender-billed Gull,Larus gelastes,landscape,landscape (rotate 90)
+VIII,532,602,Larusleucophoeus,Larus argentatus,landscape,landscape (rotate 90)
+VIII,556,603,Lesser Black-backed Gull,Larus fuscus,landscape,landscape (rotate 90)
+VIII,564,604,Greater Black-backed Gull,Larus marinus,landscape,landscape (rotate 90)
+VIII,572,605,Gull,'larus glaucus,landscape,landscape (rotate 90)
+VIII,580,606,Leucopterus,Larus,landscape,landscape (rotate 90)
+VIII,590,607,Kittiwake,YOUNG,portrait,
+VIII,592,608,Tridactyla,Rissa rissatridactyla,landscape,landscape (rotate 90)
+VIII,604,609,Catarrhactes,Stercorarius,landscape,landscape (rotate 90)
+VIII,612,610,Pomatorhineskua,Stercorarius pomatorhinus,portrait,
+VIII,622,611,Younc And Dark Form,Richardson's skua,portrait,
+VIII,624,612,2 Richardsons Skua,I buffon'sskua,landscape,landscape (rotate 90)
+VIII,646,613,Leach'S Petrel,Thalassidroma leucorrhoa,landscape,landscape (rotate 90)
+VIII,662,614,I Wilson'S Petrel,Oceanites oceanicus,landscape,landscape (rotate 90)
+VIII,672,615,I Manx Shearwater,Puffinus anglorum,portrait,
+VIII,684,616,I Sooty Shearwater,Puffinus griseus,portrait,
+VIII,698,617,Glacialis,UYUVWINGA,landscape,landscape (rotate 90)
+VIII,710,618,Capped Petrel,H esitata,landscape,landscape (rotate 90)
+VIII,724,619,Razorbill,Alca torda,portrait,
+VIII,732,620,Great Auk,Alca impennis,portrait,
+VIII,738,621,Common Guillemot,Alca commoncuillemot,landscape,landscape (rotate 90)
+VIII,748,622,Bruennichs Guillemot,Alca arra,portrait,
+VIII,756,623,Black Guillemot,Uria grylle,portrait,
+VIII,768,624,Little Auk,Mergulus alle,portrait,
+VIII,778,625,Northern Puffin,Fratercula glacialis,portrait,
+VIII,790,626,Hanhar'Timp,Colymbus glacialis,landscape,landscape (rotate 90)
+VIII,798,627,Blackthroated Diver,Colymbus arcticus,portrait,
+VIII,806,628,Redthroated Diver,Colymbus septentrionalis,portrait,
+VIII,816,629,Great Crested Grebe,Podiceps cristatus,landscape,landscape (rotate 90)
+VIII,828,630,Red-necked Grebe,Podiceps griseigena,portrait,
+VIII,836,631,Horned Grebe,384u9 GINYOH,landscape,landscape (rotate 90)
+VIII,844,632,Grebe,Podiceps nigricollis,landscape,landscape (rotate 90)
+VIII,854,633,Little Grebe,Podiceps fluviatilis,landscape,landscape (rotate 90)

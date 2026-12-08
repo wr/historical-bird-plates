@@ -1186,7 +1186,7 @@
           {
             "name": "kind",
             "type": "string",
-            "description": "old name, subspecies, pre-split, lumped, printed name, typo, error or open."
+            "description": "old name, subspecies, pre-split, lumped, printed name, error or open."
           },
           {
             "name": "ku_id",
@@ -1638,6 +1638,292 @@
               "resource": "gould-asia-plates",
               "fields": [
                 "volume",
+                "plate"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "dresser-europe-plates",
+      "path": "dresser-europe/plates.csv",
+      "title": "Dresser, A History of the Birds of Europe: plates",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "plate",
+            "type": "integer",
+            "description": "Plate number from the List of Plates."
+          },
+          {
+            "name": "list_name",
+            "type": "string",
+            "description": "English name on the List of Plates."
+          },
+          {
+            "name": "list_latin",
+            "type": "string",
+            "description": "Latin name on the List of Plates."
+          },
+          {
+            "name": "caption_name",
+            "type": "string",
+            "description": "English name engraved on the plate, as read from the scan."
+          },
+          {
+            "name": "caption_latin",
+            "type": "string",
+            "description": "Latin name engraved on the plate."
+          },
+          {
+            "name": "imprint",
+            "type": "string",
+            "description": "The plate's credit lines, as engraved, with spacing, initials and the mark after an abbreviation written by one convention (see the README): the left corner, then the centre, then the right corner, each top to bottom, joined with \" | \". They name who drew, lithographed or engraved the plate and who printed it. Empty where none can be read, with the reason in notes."
+          },
+          {
+            "name": "volume",
+            "type": "string",
+            "description": "Volume of the Smithsonian / BHL copy the plate is bound in (II–IX)."
+          },
+          {
+            "name": "bhl_barcode",
+            "type": "string",
+            "description": "BHL / Internet Archive identifier of that volume."
+          },
+          {
+            "name": "bhl_item",
+            "type": "integer",
+            "description": "BHL ItemID of that volume."
+          },
+          {
+            "name": "leaf",
+            "type": "integer",
+            "description": "Sequence number of the plate's page image in that volume (from 1)."
+          },
+          {
+            "name": "bhl_page",
+            "type": "integer",
+            "description": "BHL PageID of the plate."
+          },
+          {
+            "name": "orientation",
+            "type": "string",
+            "description": "portrait or landscape, as bound."
+          },
+          {
+            "name": "rotate",
+            "type": "integer",
+            "description": "Degrees counter-clockwise that stand the scan upright (caption along the bottom)."
+          },
+          {
+            "name": "scan_url",
+            "type": "string",
+            "description": "The unaltered full-resolution JPEG 2000 on BHL's open-data bucket."
+          },
+          {
+            "name": "page_url",
+            "type": "string",
+            "description": "The plate's page on biodiversitylibrary.org."
+          },
+          {
+            "name": "sheet_asset",
+            "type": "string",
+            "description": "The cleaned full sheet in this folio's release."
+          },
+          {
+            "name": "crop_asset",
+            "type": "string",
+            "description": "The art crop in this folio's release."
+          },
+          {
+            "name": "notes",
+            "type": "string",
+            "description": "Anything about the plate or this copy of it."
+          }
+        ]
+      }
+    },
+    {
+      "name": "dresser-europe-species",
+      "path": "dresser-europe/species.csv",
+      "title": "Dresser, A History of the Birds of Europe: identifications",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "plate",
+            "type": "integer",
+            "description": "The plate's number in its folio's own numbering."
+          },
+          {
+            "name": "figure",
+            "type": "string",
+            "description": "On a sheet with several species, this species' figure key as printed."
+          },
+          {
+            "name": "printed_name",
+            "type": "string",
+            "description": "The name the folio prints for this bird."
+          },
+          {
+            "name": "printed_latin",
+            "type": "string",
+            "description": "The Latin name the folio prints, as printed."
+          },
+          {
+            "name": "scientific",
+            "type": "string",
+            "description": "Modern scientific name, in the taxonomy named in `taxonomy`. Empty when unresolved."
+          },
+          {
+            "name": "common",
+            "type": "string",
+            "description": "Modern English name, in the taxonomy named in `taxonomy`."
+          },
+          {
+            "name": "ebird_code",
+            "type": "string",
+            "description": "eBird species code in that taxonomy version."
+          },
+          {
+            "name": "taxonomy",
+            "type": "string",
+            "description": "The taxonomy `scientific`, `common` and `ebird_code` come from, e.g. 'eBird/Clements 2025'."
+          },
+          {
+            "name": "wikidata",
+            "type": "string",
+            "description": "Wikidata item of the species: the species-rank item Wikipedia uses (see tools/identify.py). Empty when Wikidata has no species item."
+          },
+          {
+            "name": "gbif",
+            "type": "string",
+            "description": "GBIF backbone taxon key, from that Wikidata item (P846)."
+          },
+          {
+            "name": "avibase",
+            "type": "string",
+            "description": "Avibase concept ID, from that Wikidata item (P2026)."
+          },
+          {
+            "name": "birdnet_label",
+            "type": "string",
+            "description": "The species' label in BirdNET GLOBAL 6K V2.4, verbatim (Sci_Common). Empty when BirdNET has no such class."
+          },
+          {
+            "name": "form",
+            "type": "string",
+            "description": "Blank for the species itself; subspecies, variant, or pre-split (the plate predates a split and stands for a parent species).",
+            "constraints": {
+              "enum": [
+                "",
+                "subspecies",
+                "variant",
+                "pre-split"
+              ]
+            }
+          },
+          {
+            "name": "confidence",
+            "type": "string",
+            "description": "high: certain. judged: a considered call, reason given. medium/low: open. none: not identified.",
+            "constraints": {
+              "enum": [
+                "high",
+                "judged",
+                "medium",
+                "low",
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "caption_checked",
+            "type": "string",
+            "description": "yes: the identification was checked by eye against the engraved caption on the scanned leaf.",
+            "constraints": {
+              "enum": [
+                "",
+                "yes",
+                "no"
+              ]
+            }
+          },
+          {
+            "name": "reason",
+            "type": "string",
+            "description": "Why this identification, or why none."
+          },
+          {
+            "name": "sources",
+            "type": "string",
+            "description": "Where the identification comes from."
+          }
+        ]
+      }
+    },
+    {
+      "name": "dresser-europe-credits",
+      "path": "dresser-europe/credits.csv",
+      "title": "Dresser, A History of the Birds of Europe: plate credits",
+      "description": "One row per plate, name and role, generated from plates.csv's imprint by tools/credits.py.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "plate",
+            "type": "integer",
+            "description": "Plate number from the List of Plates."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Who the credit line names, as in artists.csv."
+          },
+          {
+            "name": "role",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "drew",
+                "lithographed",
+                "engraved",
+                "retouched",
+                "printed",
+                "coloured"
+              ]
+            },
+            "description": "What the credit line says they did: drew (del., Drawn from Nature), lithographed (lith., on Stone), engraved, retouched, printed (Imp., Printed by) or coloured. A joint credit gives every name every role."
+          },
+          {
+            "name": "as_printed",
+            "type": "string",
+            "description": "The name as the plate gives it."
+          }
+        ],
+        "foreignKeys": [
+          {
+            "fields": "name",
+            "reference": {
+              "resource": "artists",
+              "fields": "name"
+            }
+          },
+          {
+            "fields": [
+              "plate"
+            ],
+            "reference": {
+              "resource": "dresser-europe-plates",
+              "fields": [
                 "plate"
               ]
             }
